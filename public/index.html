@@ -46,6 +46,21 @@
   .kpi .v{font-family:var(--mono);font-size:clamp(19px,2.6vw,25px);font-weight:700;line-height:1.15}
   .kpi .s{font-size:12.5px;color:var(--mut);margin-top:3px;font-family:var(--mono)}
 
+  /* ---------- headline insight banner ---------- */
+  .insight{margin-top:14px;border-radius:16px;padding:1px;
+    background:linear-gradient(92deg,rgba(153,69,255,.85),rgba(20,241,149,.7) 60%,rgba(153,69,255,.35))}
+  .insight .in{background:linear-gradient(92deg,#1a1338,#0e1b17 58%,#0d111d);
+    border-radius:15px;padding:16px 20px 15px}
+  .insight .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--acc2);margin:0 0 6px}
+  .insight .line{font-size:clamp(17px,2.5vw,21px);line-height:1.42;font-weight:650;margin:0;letter-spacing:-.005em}
+  .insight .line .hl{font-family:var(--mono);font-weight:800;white-space:nowrap;
+    background:linear-gradient(92deg,#c9a7ff,var(--acc2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .insight .more{display:inline-block;margin-top:8px;font-family:var(--mono);font-size:12px;
+    color:var(--mut);text-decoration:none}
+  .insight .more:hover{color:var(--acc2)}
+
   /* ---------- sections / cards ---------- */
   section{margin-top:30px}
   .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:12px;flex-wrap:wrap}
@@ -145,6 +160,8 @@
   @media (max-width:760px){
     .wrap{padding:24px 14px 44px}
     .kpis{grid-template-columns:repeat(2,1fr)}
+    .insight .in{padding:14px 15px 13px}
+    .insight .line{font-size:16.5px}
     .card{padding:16px 14px}
     .hero-card .inner{padding:18px 14px 16px}
     .big3{gap:8px}
@@ -175,6 +192,7 @@
     and follows pump.fun launches to day 1, 7 and 30 to see what is still alive.</p>
     <span class="pill" id="stamp">loading snapshot…</span>
     <div class="kpis" id="kpis"></div>
+    <div class="insight" id="insight" hidden></div>
   </header>
 
   <section id="note-sec">
@@ -324,6 +342,24 @@ fetch('data.json').then(r => r.json()).then(d => {
     <div class="kpi"><div class="k">Alive at day 30</div>
       <div class="v">${d30 ? d30.alivePct.toFixed(1) + '%' : '—'}</div>
       <div class="s">${d30 ? 'of ~' + d30.indexedInWindow.toLocaleString() + ' still indexed' : 'module warming up'}</div></div>`;
+
+  /* ---- headline insight banner (data-driven, follows refresh) ---- */
+  if (lp.status === 'ok' && d30) {
+    const c1 = lp.cohorts[0];
+    const approx = v => v >= 10000 ? '~' + Math.round(v / 1000) + 'k'
+      : '~' + v.toLocaleString();
+    const oneIn = Math.max(2, Math.round(100 / d30.alivePct));
+    const banner = document.getElementById('insight');
+    banner.innerHTML = `<div class="in">
+      <p class="tag">Headline finding</p>
+      <p class="line">Only <span class="hl">~1 in ${oneIn}</span> sampled launchpad pools is still
+      alive at day 30 — while the still-indexed denominator collapses from
+      <span class="hl">${approx(c1.indexedInWindow)}</span> pools to
+      <span class="hl">${approx(d30.indexedInWindow)}</span>.</p>
+      <a class="more" href="#survival">See the denominator collapse ↓</a>
+    </div>`;
+    banner.hidden = false;
+  }
 
   document.getElementById('note').innerHTML =
     `Total crypto market cap moved <b class="${cls(d.global.marketCapChange24h)}">${fmtPct(d.global.marketCapChange24h)}</b> in 24h. ` +
