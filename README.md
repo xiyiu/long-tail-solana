@@ -72,5 +72,5 @@ dashboard — is new.
 
 ## Links
 
-- Live demo: LIVE_DEMO_TODO
-- Demo video (2:05): DEMO_VIDEO_TODO
+- Live demo: https://xiyiu.github.io/long-tail-solana/public/
+- Demo video (2:05, recorded 2026-12-14): [demo/long-tail-demo.mp4](demo/long-tail-demo.mp4) — also provided as a YouTube/Loom/X link in the Superteam submission
