@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long Tail — Solana Narrative Rotation & Launchpad Survival</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b0e14; --card:#131824; --line:#232b3d; --txt:#e6e9f0; --mut:#8b94a7; --up:#2ebd85; --dn:#f6465d; --acc:#9945ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.55 -apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--txt); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font-size: 26px; margin: 0 0 4px; } h1 .g { color: var(--acc); }
+  .sub { color: var(--mut); margin: 0 0 20px; }
+  .card { overflow:hidden; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-bottom:16px; }
+  .card h2 { font-size:17px; margin:0 0 6px; }
+  .note { font-size:16px; } .note b { color:#fff; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:right; padding:7px 8px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th:first-child, td:first-child { text-align:left; }
+  td:last-child { white-space:normal; word-break:break-word; }
+  th { color:var(--mut); font-weight:600; }
+  .up { color:var(--up); } .dn { color:var(--dn); } .mut { color:var(--mut); }
+  .bar { display:inline-block; height:8px; border-radius:4px; vertical-align:middle; margin-left:8px; }
+  .foot { color:var(--mut); font-size:13px; margin-top:18px; }
+  .pill { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 10px; font-size:12px; color:var(--mut); }
+  @media (max-width:640px){ .hideS{display:none} .bar{display:none} table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch} th,td{padding:7px 5px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Long Tail <span class="g">·</span> Solana Narrative Rotation</h1>
+  <p class="sub">Which narratives is capital rotating into today — and which Solana launches are still alive after 7 and 30 days?
+  <span class="pill" id="stamp">loading…</span></p>
+
+  <div class="card"><h2>Today's rotation note</h2><p class="note" id="note">…</p></div>
+
+  <div class="card" id="rotation">
+    <h2>Narrative rotation board</h2>
+    <p class="mut" style="margin-top:0">Relative strength = category market-cap change (24h) minus total market change (24h).
+    Positive means capital is rotating in, even on a red day. Bellwether 7d is the category's top
+    coin's market-cap change over 7 days (category history is not an endpoint) — the week-on-week check.</p>
+    <table id="narr"><thead><tr>
+      <th>Narrative</th><th>Market cap</th><th>24h</th><th>Rel. strength</th><th class="hideS">Bellwether 7d</th><th class="hideS">Share of tracked</th><th class="hideS">Top coins</th>
+    </tr></thead><tbody></tbody></table>
+    <p class="mut" id="narrFlag"></p>
+  </div>
+
+  <div class="card" id="solana">
+    <h2>Solana ecosystem — top by market cap</h2>
+    <table id="sol"><thead><tr>
+      <th>Asset</th><th>Price</th><th>Market cap</th><th>24h</th><th>7d</th>
+    </tr></thead><tbody></tbody></table>
+  </div>
+
+  <div class="card" id="survival">
+    <h2>Launchpad survival — pump.fun (Solana)</h2>
+    <p class="mut" style="margin-top:0" id="launchDef">…</p>
+    <table id="launch"><thead><tr>
+      <th>Cohort</th><th>Alive</th><th>Traded in 24h</th><th>Reserve ≥ $100</th>
+      <th class="hideS">Median reserve</th><th class="hideS">Sampled / still indexed</th>
+    </tr></thead><tbody></tbody></table>
+    <p class="mut" id="launchNote"></p>
+  </div>
+
+  <p class="foot">Data: <a href="https://www.coingecko.com/en/api" style="color:var(--mut)">CoinGecko API</a> ·
+  Snapshot rendered from <code>data.json</code>, refreshed by <code>scripts/fetch-data.mjs</code> ·
+  Built for the Superteam × CoinGecko Long Tail hackathon (Analytics track).</p>
+</div>
+<script>
+const fmt$ = v => v == null ? '—' : v >= 1e12 ? '$' + (v/1e12).toFixed(2) + 'T'
+  : v >= 1e9 ? '$' + (v/1e9).toFixed(1) + 'B' : v >= 1e6 ? '$' + (v/1e6).toFixed(0) + 'M' : '$' + v.toFixed(0);
+const fmtPct = v => v == null ? '—' : (v >= 0 ? '+' : '') + v.toFixed(2) + '%';
+const cls = v => v == null ? 'mut' : v >= 0 ? 'up' : 'dn';
+
+fetch('data.json').then(r => r.json()).then(d => {
+  document.getElementById('stamp').textContent =
+    'snapshot ' + d.fetchedAt.slice(0,16).replace('T',' ') + ' UTC · ' + d.source;
+  const ranked = d.narratives.filter(n => n.relStrength != null);
+  const top = ranked[0], bottom = ranked[ranked.length - 1];
+  document.getElementById('note').innerHTML =
+    `Total crypto market cap moved <b class="${cls(d.global.marketCapChange24h)}">${fmtPct(d.global.marketCapChange24h)}</b> in 24h. ` +
+    `Capital rotated hardest into <b>${top.name}</b> (relative strength <b class="up">${fmtPct(top.relStrength)}</b>), ` +
+    `while <b>${bottom.name}</b> lagged most (<b class="${cls(bottom.relStrength)}">${fmtPct(bottom.relStrength)}</b>). ` +
+    `BTC dominance ${d.global.btcDominance.toFixed(1)}%, ETH ${d.global.ethDominance.toFixed(1)}%.` +
+    (d.global.marketCapChange7d == null ? '' :
+      ` Week on week the total market is <b class="${cls(d.global.marketCapChange7d)}">${fmtPct(d.global.marketCapChange7d)}</b>` +
+      ` (30d <b class="${cls(d.global.marketCapChange30d)}">${fmtPct(d.global.marketCapChange30d)}</b>).`);
+  const maxRel = Math.max(...ranked.map(n => Math.abs(n.relStrength)), 1);
+  document.querySelector('#narr tbody').innerHTML = d.narratives.map(n => `<tr>
+    <td>${n.name}${n.flag ? ' †' : ''}</td><td>${fmt$(n.marketCap)}</td>
+    <td class="${cls(n.change24h)}">${fmtPct(n.change24h)}</td>
+    <td class="${cls(n.relStrength)}">${fmtPct(n.relStrength)}${n.relStrength == null ? '' :
+      `<span class="bar" style="width:${Math.round(Math.abs(n.relStrength)/maxRel*70)}px;background:${n.relStrength>=0?'var(--up)':'var(--dn)'}"></span>`}</td>
+    <td class="hideS ${cls(n.bellwetherChange7d)}">${fmtPct(n.bellwetherChange7d)}</td>
+    <td class="hideS mut">${n.sharePct == null ? '—' : n.sharePct.toFixed(1) + '%'}</td>
+    <td class="hideS mut">${n.topCoins.join(', ')}</td></tr>`).join('');
+  const flagged = d.narratives.filter(n => n.flag);
+  document.getElementById('narrFlag').textContent = flagged.length
+    ? '† ' + flagged.map(n => `${n.name}: ${n.flag}.`).join(' ') : '';
+  document.querySelector('#sol tbody').innerHTML = d.solanaTop.slice(0, 15).map(c => `<tr>
+    <td><b>${c.symbol}</b> <span class="mut">${c.name}</span></td>
+    <td>$${c.price >= 1 ? c.price.toLocaleString(undefined,{maximumFractionDigits:2}) : c.price.toPrecision(3)}</td>
+    <td>${fmt$(c.marketCap)}</td>
+    <td class="${cls(c.change24h)}">${fmtPct(c.change24h)}</td>
+    <td class="${cls(c.change7d)}">${fmtPct(c.change7d)}</td></tr>`).join('');
+  const lp = d.launchpad;
+  if (lp.status !== 'ok') {
+    document.getElementById('launchDef').textContent =
+      'Module built against the CoinGecko onchain megafilter endpoint. It activates when the ' +
+      'Analyst API key is configured — survival rows are never fabricated.';
+  } else {
+    document.getElementById('launchDef').textContent = lp.definition +
+      ' Cohorts are pools created in the 24h window ending 1, 7 and 30 days ago.';
+    document.querySelector('#launch tbody').innerHTML = lp.cohorts.map(c => `<tr>
+      <td><b>${c.label}</b></td>
+      <td class="${c.alivePct >= 10 ? 'up' : 'dn'}"><b>${c.alivePct.toFixed(1)}%</b></td>
+      <td>${c.traded24hPct.toFixed(1)}%</td>
+      <td>${c.reserve100Pct.toFixed(1)}%</td>
+      <td class="hideS">${fmt$(c.medianReserveUsd)}</td>
+      <td class="hideS mut">${c.sampled} / ~${c.indexedInWindow.toLocaleString()}</td></tr>`).join('');
+    const [d1, d7, d30] = lp.cohorts;
+    document.getElementById('launchNote').innerHTML =
+      `Only <b>${d1.alivePct.toFixed(1)}%</b> of sampled day-1 pools are still alive by this ` +
+      `definition. The day-7 (${d7.alivePct.toFixed(1)}%) and day-30 (${d30.alivePct.toFixed(1)}%) ` +
+      `rows are percentages of what CoinGecko still indexes — and that denominator collapses: ` +
+      `~${d1.indexedInWindow.toLocaleString()} pools from the day-1 window are still indexed, ` +
+      `versus ~${d7.indexedInWindow.toLocaleString()} at day 7 and ~${d30.indexedInWindow.toLocaleString()} ` +
+      `at day 30. Read the percentages with the denominator, or survivorship bias will flatter them. ` +
+      `Survival here is an upper bound — delisted pools are not counted, and launch rates differ by date.`;
+  }
+}).catch(e => { document.getElementById('note').textContent = 'Failed to load data.json: ' + e.message; });
+</script>
+</body>
+</html>

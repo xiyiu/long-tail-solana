@@ -1,0 +1,11 @@
+.env
+node_modules/
+PLAN.md
+ELIGIBILITY.md
+SUBMISSION.md
+demo/*.mp4
+demo/*.m4a
+demo/*.mp3
+demo/scene-*.png
+demo/scenes.txt
+demo/video-silent.mp4

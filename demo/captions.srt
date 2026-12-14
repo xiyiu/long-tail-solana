@@ -1,0 +1,98 @@
+1
+00:00:00,000 --> 00:00:01,955
+Most dashboards show prices.
+
+2
+00:00:01,955 --> 00:00:10,823
+Long Tail answers two questions Solana traders and writers
+actually ask: where is capital rotating, and which launches
+survive?
+
+3
+00:00:10,823 --> 00:00:16,200
+Everything you see is live CoinGecko data from December 14 — no
+mock numbers.
+
+4
+00:00:16,800 --> 00:00:25,199
+The rotation board ranks narratives by relative strength:
+category change minus the total market.
+
+5
+00:00:25,199 --> 00:00:32,646
+Today the market is down 5% in 24 hours, yet Storage is up 3% —
+relative strength +8%.
+
+6
+00:00:32,646 --> 00:00:40,525
+Rotation stays visible on red days, and the daily note writes
+itself from the same numbers.
+
+7
+00:00:40,525 --> 00:00:48,405
+RWA is flagged and excluded: its aggregate printed −42.8% while
+its top coins moved ~+0.2%.
+
+8
+00:00:48,405 --> 00:00:54,120
+That is a reconstitution, not rotation — so we say so on the
+page.
+
+9
+00:00:54,720 --> 00:01:04,160
+Below that, the Solana ecosystem board: top assets by market
+cap, with 24-hour and 7-day moves, straight from CoinGecko
+markets.
+
+10
+00:01:04,760 --> 00:01:07,170
+Now the part nobody shows.
+
+11
+00:01:07,170 --> 00:01:16,070
+We sampled pump.fun pools on Solana created 1, 7 and 30 days ago
+— about 1,180 pools per cohort.
+
+12
+00:01:16,070 --> 00:01:22,837
+Alive means at least $1,000 in reserves and a trade in the last
+24 hours.
+
+13
+00:01:22,837 --> 00:01:24,506
+Day 1: 8.7% alive.
+
+14
+00:01:24,506 --> 00:01:25,711
+Day 7: 12.2%.
+
+15
+00:01:25,711 --> 00:01:27,009
+Day 30: 11.1%.
+
+16
+00:01:27,009 --> 00:01:38,411
+But read the denominator: ~46,000 pools from the day-1 window
+are still indexed, versus ~5,100 at day 7 and ~320 at day 30.
+
+17
+00:01:38,411 --> 00:01:46,939
+The percentages only look stable because almost everything else
+has vanished from the index.
+
+18
+00:01:46,939 --> 00:01:51,760
+The method, and its limits, are printed on the page.
+
+19
+00:01:52,360 --> 00:01:54,730
+One fetch script, no build step.
+
+20
+00:01:54,730 --> 00:02:00,656
+CoinGecko categories, global, markets and onchain data; Solana
+pools throughout.
+
+21
+00:02:00,656 --> 00:02:04,360
+Long Tail — see the rotation, count the survivors.
