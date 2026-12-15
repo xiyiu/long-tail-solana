@@ -299,7 +299,7 @@ function survivalChart(cohorts) {
     const y = yBar(c.indexedInWindow);
     g += `<rect x="${xs[i] - bw / 2}" y="${y}" width="${bw}" height="${T + ih - y}" rx="7"
             fill="url(#barGrad)" opacity="${1 - i * 0.22}"/>
-          <text x="${xs[i]}" y="${y + 22}" text-anchor="middle" font-size="14" font-weight="700"
+          <text x="${xs[i]}" y="${y + 52}" text-anchor="middle" font-size="14" font-weight="700"
             fill="#ffffff" font-family="var(--mono)">~${c.indexedInWindow.toLocaleString()}</text>
           <text x="${xs[i]}" y="${H - 24}" text-anchor="middle" font-size="13" font-weight="700"
             fill="#8b94a9" font-family="var(--mono)">${esc(c.label.toUpperCase())}</text>

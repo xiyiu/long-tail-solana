@@ -1,130 +1,22 @@
 {
-  "fetchedAt": "2026-12-14T03:32:07.045Z",
+  "fetchedAt": "2026-12-15T02:20:07.983Z",
   "source": "CoinGecko Analyst API (pro host)",
   "global": {
-    "totalMarketCapUsd": 1728976859616.659,
-    "marketCapChange24h": -5.005455404630967,
-    "marketCapChange7d": -0.031659069398674876,
-    "marketCapChange30d": -25.390286474062222,
-    "btcDominance": 55.03921272120345,
-    "ethDominance": 10.389976896996915
+    "totalMarketCapUsd": 1705084904731.7246,
+    "marketCapChange24h": -4.010176486266097,
+    "marketCapChange7d": -2.707150110464058,
+    "marketCapChange30d": -22.076463260621633,
+    "btcDominance": 53.89227573808392,
+    "ethDominance": 9.983418564223946
   },
   "narratives": [
     {
-      "id": "storage",
-      "name": "Storage",
-      "marketCap": 1225553459.1262496,
-      "change24h": 3.008261136550256,
-      "relStrength": 8.013716541181223,
-      "sharePct": 0.06469925157570547,
-      "volume24h": 98293810.6243405,
-      "topCoins": [
-        "bittorrent",
-        "filecoin",
-        "arweave"
-      ],
-      "flag": null,
-      "bellwether": "bittorrent",
-      "bellwetherChange7d": 25.8600974032897,
-      "bellwetherChange30d": 23.802456614781388
-    },
-    {
-      "id": "decentralized-exchange",
-      "name": "Decentralized Exchange (DEX)",
-      "marketCap": 23155019725.28251,
-      "change24h": 1.1252729172857305,
-      "relStrength": 6.130728321916698,
-      "sharePct": 1.2223966529493908,
-      "volume24h": 1250292727.7172873,
-      "topCoins": [
-        "hyperliquid",
-        "uniswap",
-        "aster-2"
-      ],
-      "flag": null,
-      "bellwether": "hyperliquid",
-      "bellwetherChange7d": 5.012669395693425,
-      "bellwetherChange30d": -5.7534685845228095
-    },
-    {
-      "id": "decentralized-finance-defi",
-      "name": "Decentralized Finance (DeFi)",
-      "marketCap": 50080424615.68906,
-      "change24h": 0.8318893627489505,
-      "relStrength": 5.837344767379918,
-      "sharePct": 2.643838966876789,
-      "volume24h": 2251230169.023149,
-      "topCoins": [
-        "hyperliquid",
-        "staked-ether",
-        "wrapped-steth"
-      ],
-      "flag": null,
-      "bellwether": "hyperliquid",
-      "bellwetherChange7d": 5.012669395693425,
-      "bellwetherChange30d": -5.7534685845228095
-    },
-    {
-      "id": "artificial-intelligence",
-      "name": "Artificial Intelligence (AI)",
-      "marketCap": 14935922317.712172,
-      "change24h": 0.7207716589360753,
-      "relStrength": 5.726227063567043,
-      "sharePct": 0.7884951801595026,
-      "volume24h": 766787464.4499052,
-      "topCoins": [
-        "near",
-        "bittensor",
-        "pieverse"
-      ],
-      "flag": null,
-      "bellwether": "near",
-      "bellwetherChange7d": -14.212277248506178,
-      "bellwetherChange30d": -16.875599751390645
-    },
-    {
-      "id": "meme-token",
-      "name": "Meme",
-      "marketCap": 17401485890.191845,
-      "change24h": 0.583656419351804,
-      "relStrength": 5.589111823982772,
-      "sharePct": 0.9186568770352033,
-      "volume24h": 975182799.8486202,
-      "topCoins": [
-        "dogecoin",
-        "shiba-inu",
-        "pepe"
-      ],
-      "flag": null,
-      "bellwether": "dogecoin",
-      "bellwetherChange7d": -1.1276977028460584,
-      "bellwetherChange30d": -16.067756637700985
-    },
-    {
-      "id": "depin",
-      "name": "DePIN",
-      "marketCap": 6415565507.910801,
-      "change24h": 0.3449243515880496,
-      "relStrength": 5.350379756219017,
-      "sharePct": 0.3386896619692704,
-      "volume24h": 259956133.12381583,
-      "topCoins": [
-        "bittensor",
-        "render-token",
-        "beldex"
-      ],
-      "flag": null,
-      "bellwether": "bittensor",
-      "bellwetherChange7d": -2.8197124516971943,
-      "bellwetherChange30d": -19.237886495550054
-    },
-    {
       "id": "solana-ecosystem",
       "name": "Solana Ecosystem",
-      "marketCap": 351846155998,
-      "change24h": -0.06431526004626718,
-      "relStrength": 4.9411401445847005,
-      "sharePct": 18.574614426929276,
+      "marketCap": 348987973058,
+      "change24h": -0.740733468300794,
+      "relStrength": 3.269443017965303,
+      "sharePct": 18.783350980570034,
       "volume24h": null,
       "topCoins": [
         "solana",
@@ -133,53 +25,35 @@
       ],
       "flag": null,
       "bellwether": "solana",
-      "bellwetherChange7d": -2.9091922556199594,
-      "bellwetherChange30d": -17.91031740979574
+      "bellwetherChange7d": -6.940399025796129,
+      "bellwetherChange30d": -23.320318668374014
     },
     {
-      "id": "gaming",
-      "name": "Gaming (GameFi)",
-      "marketCap": 2474390053.010336,
-      "change24h": -0.343864922472903,
-      "relStrength": 4.661590482158064,
-      "sharePct": 0.13062766323573913,
-      "volume24h": 233962945.80829725,
+      "id": "storage",
+      "name": "Storage",
+      "marketCap": 1202725493.7672384,
+      "change24h": -1.1511768658078996,
+      "relStrength": 2.8589996204581976,
+      "sharePct": 0.06473350609980733,
+      "volume24h": 100537196.60206968,
       "topCoins": [
-        "beam-2",
-        "geodnet",
-        "floki"
+        "bittorrent",
+        "filecoin",
+        "arweave"
       ],
       "flag": null,
-      "bellwether": "beam-2",
-      "bellwetherChange7d": 6.4635661335559025,
-      "bellwetherChange30d": 0.5899094493261352
-    },
-    {
-      "id": "layer-1",
-      "name": "Layer 1 (L1)",
-      "marketCap": 1386978607024.273,
-      "change24h": -0.7488218673808418,
-      "relStrength": 4.256633537250126,
-      "sharePct": 73.22118603456272,
-      "volume24h": 32302656015.974766,
-      "topCoins": [
-        "bitcoin",
-        "ethereum",
-        "binancecoin"
-      ],
-      "flag": null,
-      "bellwether": "bitcoin",
-      "bellwetherChange7d": -0.2732894118635242,
-      "bellwetherChange30d": -26.211722847103953
+      "bellwether": "bittorrent",
+      "bellwetherChange7d": 18.5323651556528,
+      "bellwetherChange30d": 19.82374705643294
     },
     {
       "id": "liquid-staking-tokens",
       "name": "Liquid Staking Tokens",
-      "marketCap": 37331474.529654846,
-      "change24h": -2.049332271467341,
-      "relStrength": 2.956123133163626,
-      "sharePct": 0.0019707981274094443,
-      "volume24h": 72913484.16782889,
+      "marketCap": 36628672.20234175,
+      "change24h": -1.4013503764563966,
+      "relStrength": 2.6088261098097005,
+      "sharePct": 0.001971441021019056,
+      "volume24h": 94799869.66192175,
       "topCoins": [
         "staked-ether",
         "wrapped-steth",
@@ -187,26 +61,152 @@
       ],
       "flag": null,
       "bellwether": "staked-ether",
-      "bellwetherChange7d": 1.7938013114324434,
-      "bellwetherChange30d": -18.058425782727827
+      "bellwetherChange7d": -2.697324588523321,
+      "bellwetherChange30d": -25.127142581505733
+    },
+    {
+      "id": "decentralized-exchange",
+      "name": "Decentralized Exchange (DEX)",
+      "marketCap": 22630557093.532696,
+      "change24h": -1.6694818791716244,
+      "relStrength": 2.3406946070944725,
+      "sharePct": 1.2180296445431025,
+      "volume24h": 1965419679.8019898,
+      "topCoins": [
+        "hyperliquid",
+        "uniswap",
+        "aster-2"
+      ],
+      "flag": null,
+      "bellwether": "hyperliquid",
+      "bellwetherChange7d": 2.4577719943278518,
+      "bellwetherChange30d": -10.872641429250551
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming (GameFi)",
+      "marketCap": 2401470332.9376316,
+      "change24h": -2.183004758780931,
+      "relStrength": 1.8271717274851662,
+      "sharePct": 0.12925276403578884,
+      "volume24h": 239021496.89662033,
+      "topCoins": [
+        "beam-2",
+        "geodnet",
+        "gmt-token"
+      ],
+      "flag": null,
+      "bellwether": "beam-2",
+      "bellwetherChange7d": 5.664899574612155,
+      "bellwetherChange30d": -0.9200664735955398
+    },
+    {
+      "id": "decentralized-finance-defi",
+      "name": "Decentralized Finance (DeFi)",
+      "marketCap": 48486176220.72162,
+      "change24h": -2.4423859609331555,
+      "relStrength": 1.5677905253329416,
+      "sharePct": 2.609639689526561,
+      "volume24h": 3128882570.516458,
+      "topCoins": [
+        "hyperliquid",
+        "staked-ether",
+        "wrapped-steth"
+      ],
+      "flag": null,
+      "bellwether": "hyperliquid",
+      "bellwetherChange7d": 2.4577719943278518,
+      "bellwetherChange30d": -10.872641429250551
+    },
+    {
+      "id": "depin",
+      "name": "DePIN",
+      "marketCap": 6178724052.24496,
+      "change24h": -2.9106213773262315,
+      "relStrength": 1.0995551089398656,
+      "sharePct": 0.33255341571934033,
+      "volume24h": 373353507.0033915,
+      "topCoins": [
+        "bittensor",
+        "beldex",
+        "render-token"
+      ],
+      "flag": null,
+      "bellwether": "bittensor",
+      "bellwetherChange7d": -4.891129219045322,
+      "bellwetherChange30d": -27.003259562977227
+    },
+    {
+      "id": "meme-token",
+      "name": "Meme",
+      "marketCap": 16742489149.916058,
+      "change24h": -2.9961290026865512,
+      "relStrength": 1.0140474835795459,
+      "sharePct": 0.9011200220902569,
+      "volume24h": 1268398902.07704,
+      "topCoins": [
+        "dogecoin",
+        "shiba-inu",
+        "pepe"
+      ],
+      "flag": null,
+      "bellwether": "dogecoin",
+      "bellwetherChange7d": -6.0002811748647025,
+      "bellwetherChange30d": -23.61012383398917
+    },
+    {
+      "id": "layer-1",
+      "name": "Layer 1 (L1)",
+      "marketCap": 1330067130824.7048,
+      "change24h": -3.618245440709301,
+      "relStrength": 0.39193104555679614,
+      "sharePct": 71.58733158362487,
+      "volume24h": 42906246991.93653,
+      "topCoins": [
+        "bitcoin",
+        "ethereum",
+        "binancecoin"
+      ],
+      "flag": null,
+      "bellwether": "bitcoin",
+      "bellwetherChange7d": -3.806840598561012,
+      "bellwetherChange30d": -30.292078315238474
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence (AI)",
+      "marketCap": 13990254756.938412,
+      "change24h": -5.585185960309184,
+      "relStrength": -1.575009474043087,
+      "sharePct": 0.7529883139081426,
+      "volume24h": 1203618819.236292,
+      "topCoins": [
+        "near",
+        "bittensor",
+        "pieverse"
+      ],
+      "flag": null,
+      "bellwether": "near",
+      "bellwetherChange7d": -22.70782230473902,
+      "bellwetherChange30d": -29.309000597838164
     },
     {
       "id": "real-world-assets-rwa",
       "name": "Real World Assets (RWA)",
-      "marketCap": 39680820616.37498,
+      "marketCap": 67240263487.673225,
       "change24h": null,
       "relStrength": null,
-      "sharePct": 2.0948244865790175,
-      "volume24h": 1221702364.4540787,
+      "sharePct": 3.619028638861061,
+      "volume24h": 2517117684.8454676,
       "topCoins": [
         "figure-heloc",
         "chainlink",
         "stellar"
       ],
-      "flag": "category aggregate -42.8% vs top-3 weighted 0.2% \u2014 likely reconstitution, excluded from ranking",
+      "flag": "category aggregate 70.1% vs top-3 weighted -1.2% — likely reconstitution, excluded from ranking",
       "bellwether": "figure-heloc",
-      "bellwetherChange7d": 0.6787333790468684,
-      "bellwetherChange30d": null
+      "bellwetherChange7d": -4.356140741525948,
+      "bellwetherChange30d": -1.0100774029667925
     }
   ],
   "solanaTop": [
@@ -214,116 +214,116 @@
       "id": "tether",
       "symbol": "USDT",
       "name": "Tether",
-      "price": 0.999511,
-      "marketCap": 171809334816,
-      "change24h": -0.00991,
-      "change7d": 0.0242
+      "price": 0.999315,
+      "marketCap": 171775605437,
+      "change24h": -0.02187,
+      "change7d": -0.0002
     },
     {
       "id": "usd-coin",
       "symbol": "USDC",
       "name": "USDC",
-      "price": 0.999661,
-      "marketCap": 69678147154,
-      "change24h": -0.01244,
-      "change7d": 0.0003
+      "price": 0.999694,
+      "marketCap": 69599589042,
+      "change24h": 0.00132,
+      "change7d": 0.0017
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "name": "Solana",
-      "price": 57.39,
-      "marketCap": 34109393972,
-      "change24h": -0.50134,
-      "change7d": -5.4053
+      "price": 55.47,
+      "marketCap": 32970768315,
+      "change24h": -3.35319,
+      "change7d": -5.7696
     },
     {
       "id": "usds",
       "symbol": "USDS",
       "name": "USDS",
-      "price": 1,
-      "marketCap": 7144516206,
-      "change24h": 0.00414,
-      "change7d": 0.0078
+      "price": 0.999884,
+      "marketCap": 7126726869,
+      "change24h": -0.00317,
+      "change7d": -0.0012
     },
     {
       "id": "wrapped-bitcoin",
       "symbol": "WBTC",
       "name": "Wrapped Bitcoin",
-      "price": 47336,
-      "marketCap": 5561109172,
-      "change24h": -1.35316,
-      "change7d": 2.4498
+      "price": 45524,
+      "marketCap": 5348217945,
+      "change24h": -4.02409,
+      "change7d": -3.083
     },
     {
       "id": "chainlink",
       "symbol": "LINK",
       "name": "Chainlink",
-      "price": 7.24,
-      "marketCap": 5551628410,
-      "change24h": 0.6085,
-      "change7d": -3.6584
+      "price": 6.86,
+      "marketCap": 5257458460,
+      "change24h": -5.1883,
+      "change7d": -6.9457
     },
     {
       "id": "coinbase-wrapped-btc",
       "symbol": "CBBTC",
       "name": "Coinbase Wrapped BTC",
-      "price": 47315,
-      "marketCap": 5061386673,
-      "change24h": -1.39668,
-      "change7d": 2.5526
+      "price": 45483,
+      "marketCap": 4863594212,
+      "change24h": -4.01171,
+      "change7d": -3.1033
     },
     {
       "id": "ethena-usde",
       "symbol": "USDE",
       "name": "Ethena USDe",
-      "price": 0.999666,
-      "marketCap": 4751825412,
-      "change24h": -0.00514,
-      "change7d": 0.0469
+      "price": 0.999531,
+      "marketCap": 4751149116,
+      "change24h": -0.01476,
+      "change7d": 0.0421
     },
     {
       "id": "global-dollar",
       "symbol": "USDG",
       "name": "Global Dollar",
-      "price": 1,
-      "marketCap": 2537897907,
-      "change24h": 0.00667,
-      "change7d": -0.0055
+      "price": 0.999916,
+      "marketCap": 2578987225,
+      "change24h": -0.00684,
+      "change7d": -0.0012
     },
     {
       "id": "hashnote-usyc",
       "symbol": "USYC",
       "name": "Circle USYC",
       "price": 1.15,
-      "marketCap": 2521087262,
-      "change24h": 0,
-      "change7d": 0.0686
+      "marketCap": 2521125876,
+      "change24h": 0.00042,
+      "change7d": 0.0693
     },
     {
       "id": "paypal-usd",
       "symbol": "PYUSD",
       "name": "PayPal USD",
-      "price": 0.99997,
-      "marketCap": 2478959249,
-      "change24h": -0.00227,
-      "change7d": -0.0028
+      "price": 0.999856,
+      "marketCap": 2438138496,
+      "change24h": -0.0016,
+      "change7d": -0.0009
     },
     {
       "id": "ondo-us-dollar-yield",
       "symbol": "USDY",
       "name": "Ondo US Dollar Yield",
-      "price": 1.15,
-      "marketCap": 2361378446,
-      "change24h": -0.03939,
-      "change7d": -0.0693
+      "price": 1.16,
+      "marketCap": 2370735846,
+      "change24h": 0.07159,
+      "change7d": -0.0532
     },
     {
       "id": "blackrock-usd-institutional-digital-liquidity-fund",
       "symbol": "BUIDL",
       "name": "BlackRock USD Institutional Digital Liquidity Fund",
       "price": 1,
-      "marketCap": 2084397349,
+      "marketCap": 2134031148,
       "change24h": 0,
       "change7d": 0
     },
@@ -331,109 +331,109 @@
       "id": "usd1-wlfi",
       "symbol": "USD1",
       "name": "USD1",
-      "price": 0.998731,
-      "marketCap": 2073527848,
-      "change24h": -0.01361,
-      "change7d": -0.0091
+      "price": 0.998931,
+      "marketCap": 2063397074,
+      "change24h": 0.02054,
+      "change7d": 0.0239
     },
     {
       "id": "pax-gold",
       "symbol": "PAXG",
       "name": "PAX Gold",
-      "price": 3686.4,
-      "marketCap": 1612243450,
-      "change24h": -0.58816,
-      "change7d": -1.0723
+      "price": 3651.99,
+      "marketCap": 1597119922,
+      "change24h": -1.23642,
+      "change7d": -2.4966
     },
     {
       "id": "open-usd",
       "symbol": "OUSD",
       "name": "Open USD",
-      "price": 0.999239,
-      "marketCap": 1493623881,
-      "change24h": -0.05327,
-      "change7d": -0.0886
+      "price": 0.999225,
+      "marketCap": 1496845622,
+      "change24h": -0.22769,
+      "change7d": 0.0062
     },
     {
       "id": "ethena",
       "symbol": "ENA",
       "name": "Ethena",
-      "price": 0.103665,
-      "marketCap": 1409194112,
-      "change24h": 5.77943,
-      "change7d": 13.9987
+      "price": 0.099531,
+      "marketCap": 1352998729,
+      "change24h": -2.56384,
+      "change7d": 12.4733
     },
     {
       "id": "aave",
       "symbol": "AAVE",
       "name": "Aave",
-      "price": 90.48,
-      "marketCap": 1397528754,
-      "change24h": 1.4319,
-      "change7d": 5.6367
+      "price": 85.34,
+      "marketCap": 1318252858,
+      "change24h": -5.20115,
+      "change7d": 0.7907
     },
     {
       "id": "usdgo",
       "symbol": "USDGO",
       "name": "USDGO",
-      "price": 0.999852,
-      "marketCap": 1127296092,
-      "change24h": -0.01117,
-      "change7d": -0.0291
-    },
-    {
-      "id": "pump-fun",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "price": 0.00246091,
-      "marketCap": 859487034,
-      "change24h": 3.42087,
-      "change7d": 3.5533
+      "price": 0.999766,
+      "marketCap": 1147456651,
+      "change24h": -0.00701,
+      "change7d": -0.008
     },
     {
       "id": "ethena-staked-usde",
       "symbol": "SUSDE",
       "name": "Ethena Staked USDe",
       "price": 1.26,
-      "marketCap": 844537339,
-      "change24h": 0.03363,
-      "change7d": 0.1199
+      "marketCap": 848548959,
+      "change24h": 0.00459,
+      "change7d": 0.151
+    },
+    {
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "price": 0.00225328,
+      "marketCap": 786522111,
+      "change24h": -7.47425,
+      "change7d": -2.088
     },
     {
       "id": "wrapped-solana",
       "symbol": "WSOL",
       "name": "Wrapped SOL",
-      "price": 57.35,
-      "marketCap": 807407861,
-      "change24h": -0.54191,
-      "change7d": -5.3796
+      "price": 55.45,
+      "marketCap": 783062737,
+      "change24h": -3.24972,
+      "change7d": -5.783
     },
     {
       "id": "superstate-short-duration-us-government-securities-fund-ustb",
       "symbol": "USTB",
       "name": "Invesco Short Duration US Government Securities Fund",
       "price": 11.31,
-      "marketCap": 761723013,
-      "change24h": 0,
-      "change7d": 0.0717
-    },
-    {
-      "id": "gatechain-token",
-      "symbol": "GT",
-      "name": "Gate",
-      "price": 6.15,
-      "marketCap": 719438078,
-      "change24h": -0.85626,
-      "change7d": -2.9867
+      "marketCap": 764235199,
+      "change24h": 0.00947,
+      "change7d": 0.0709
     },
     {
       "id": "sofiusd",
       "symbol": "SOFID",
       "name": "SoFiUSD",
-      "price": 0.999448,
-      "marketCap": 714415433,
-      "change24h": 0.01301,
-      "change7d": 0.0113
+      "price": 0.999044,
+      "marketCap": 712109856,
+      "change24h": -0.01321,
+      "change7d": -0.0041
+    },
+    {
+      "id": "gatechain-token",
+      "symbol": "GT",
+      "name": "Gate",
+      "price": 6.08,
+      "marketCap": 711354908,
+      "change24h": -1.64151,
+      "change7d": -3.5034
     }
   ],
   "launchpad": {
@@ -447,16 +447,16 @@
           24,
           48
         ],
-        "sampled": 1181,
-        "indexedInWindow": 45980,
+        "sampled": 1199,
+        "indexedInWindow": 43500,
         "createdSpanUtc": [
-          "2026-12-12T03:31:00Z",
-          "2026-12-13T03:30:58Z"
+          "2026-12-13T02:19:00Z",
+          "2026-12-14T02:19:00Z"
         ],
-        "alivePct": 8.721422523285352,
-        "reserve100Pct": 84.50465707027942,
-        "traded24hPct": 11.26164267569856,
-        "medianReserveUsd": 1276.6181,
+        "alivePct": 10.925771476230192,
+        "reserve100Pct": 86.5721434528774,
+        "traded24hPct": 12.92743953294412,
+        "medianReserveUsd": 1235.8736,
         "medianVolume24hUsd": 0
       },
       {
@@ -465,16 +465,16 @@
           168,
           192
         ],
-        "sampled": 1183,
-        "indexedInWindow": 5100,
+        "sampled": 1185,
+        "indexedInWindow": 5140,
         "createdSpanUtc": [
-          "2026-12-06T03:31:05Z",
-          "2026-12-07T03:30:58Z"
+          "2026-12-07T02:19:15Z",
+          "2026-12-08T02:18:56Z"
         ],
-        "alivePct": 12.172442941673712,
-        "reserve100Pct": 89.51817413355874,
-        "traded24hPct": 13.102282333051562,
-        "medianReserveUsd": 1348.5789,
+        "alivePct": 10.464135021097047,
+        "reserve100Pct": 88.86075949367088,
+        "traded24hPct": 12.067510548523206,
+        "medianReserveUsd": 1380.7215,
         "medianVolume24hUsd": 0
       },
       {
@@ -483,16 +483,16 @@
           720,
           744
         ],
-        "sampled": 316,
-        "indexedInWindow": 320,
+        "sampled": 272,
+        "indexedInWindow": 280,
         "createdSpanUtc": [
-          "2026-11-13T03:35:04Z",
-          "2026-11-14T03:28:01Z"
+          "2026-11-14T02:28:41Z",
+          "2026-11-15T02:19:47Z"
         ],
-        "alivePct": 11.075949367088606,
-        "reserve100Pct": 95.56962025316456,
-        "traded24hPct": 13.291139240506327,
-        "medianReserveUsd": 1791.1859,
+        "alivePct": 9.926470588235293,
+        "reserve100Pct": 95.95588235294117,
+        "traded24hPct": 13.23529411764706,
+        "medianReserveUsd": 2049.0516,
         "medianVolume24hUsd": 0
       }
     ]
