@@ -1,98 +1,111 @@
 1
-00:00:00,000 --> 00:00:01,955
-Most dashboards show prices.
+00:00:00,000 --> 00:00:05,468
+Only ~1 in 10 sampled launchpad pools is still alive at day 30 —
 
 2
-00:00:01,955 --> 00:00:10,823
-Long Tail answers two questions Solana traders and writers
-actually ask: where is capital rotating, and which launches
-survive?
+00:00:05,468 --> 00:00:10,509
+while the denominator collapses from ~43,500 pools to ~280.
 
 3
-00:00:10,823 --> 00:00:16,200
-Everything you see is live CoinGecko data from December 14 — no
-mock numbers.
+00:00:10,509 --> 00:00:14,097
+That is the headline finding of Long Tail,
 
 4
-00:00:16,800 --> 00:00:25,199
-The rotation board ranks narratives by relative strength:
-category change minus the total market.
+00:00:14,097 --> 00:00:19,480
+built on live CoinGecko data from December 15. No mock numbers.
 
 5
-00:00:25,199 --> 00:00:32,646
-Today the market is down 5% in 24 hours, yet Storage is up 3% —
-relative strength +8%.
+00:00:19,880 --> 00:00:25,687
+Most dashboards show prices. Long Tail answers where capital is rotating.
 
 6
-00:00:32,646 --> 00:00:40,525
-Rotation stays visible on red days, and the daily note writes
-itself from the same numbers.
+00:00:25,687 --> 00:00:29,505
+The board ranks narratives by relative strength:
 
 7
-00:00:40,525 --> 00:00:48,405
-RWA is flagged and excluded: its aggregate printed −42.8% while
-its top coins moved ~+0.2%.
+00:00:29,505 --> 00:00:32,608
+category change minus the total market.
 
 8
-00:00:48,405 --> 00:00:54,120
-That is a reconstitution, not rotation — so we say so on the
-page.
+00:00:32,608 --> 00:00:37,938
+Today the market is down 4%, yet the Solana ecosystem is down <1% —
 
 9
-00:00:54,720 --> 00:01:04,160
-Below that, the Solana ecosystem board: top assets by market
-cap, with 24-hour and 7-day moves, straight from CoinGecko
-markets.
+00:00:37,938 --> 00:00:42,790
+relative strength +3.3%, the strongest rotation on the board.
 
 10
-00:01:04,760 --> 00:01:07,170
-Now the part nobody shows.
+00:00:42,790 --> 00:00:45,336
+And RWA is flagged and excluded:
 
 11
-00:01:07,170 --> 00:01:16,070
-We sampled pump.fun pools on Solana created 1, 7 and 30 days ago
-— about 1,180 pools per cohort.
+00:00:45,336 --> 00:00:49,950
+its aggregate printed +70% while its top coins moved ~-1%.
 
 12
-00:01:16,070 --> 00:01:22,837
-Alive means at least $1,000 in reserves and a trade in the last
-24 hours.
+00:00:49,950 --> 00:00:55,200
+That is a reconstitution, not rotation — so we say so on the page.
 
 13
-00:01:22,837 --> 00:01:24,506
-Day 1: 8.7% alive.
+00:00:55,600 --> 00:00:58,805
+Below that, the Solana ecosystem board:
 
 14
-00:01:24,506 --> 00:01:25,711
-Day 7: 12.2%.
+00:00:58,805 --> 00:01:03,571
+top assets by market cap, 24h and 7d moves and sparklines,
 
 15
-00:01:25,711 --> 00:01:27,009
-Day 30: 11.1%.
+00:01:03,571 --> 00:01:06,200
+straight from CoinGecko markets.
 
 16
-00:01:27,009 --> 00:01:38,411
-But read the denominator: ~46,000 pools from the day-1 window
-are still indexed, versus ~5,100 at day 7 and ~320 at day 30.
+00:01:06,600 --> 00:01:09,300
+Now the part nobody shows.
 
 17
-00:01:38,411 --> 00:01:46,939
-The percentages only look stable because almost everything else
-has vanished from the index.
+00:01:09,300 --> 00:01:16,153
+We sampled pump.fun pools on Solana created 1, 7 and 30 days ago —
 
 18
-00:01:46,939 --> 00:01:51,760
-The method, and its limits, are printed on the page.
+00:01:16,153 --> 00:01:21,241
+~1,200 pools per cohort, a near-census at day 30.
 
 19
-00:01:52,360 --> 00:01:54,730
-One fetch script, no build step.
+00:01:21,241 --> 00:01:27,680
+Alive = at least $1,000 in reserves + a trade in the last 24h.
 
 20
-00:01:54,730 --> 00:02:00,656
-CoinGecko categories, global, markets and onchain data; Solana
-pools throughout.
+00:01:27,680 --> 00:01:32,560
+Day 1: 10.9% alive. Day 7: 10.5%. Day 30: 9.9%.
 
 21
-00:02:00,656 --> 00:02:04,360
+00:01:32,960 --> 00:01:38,126
+But read the denominator: ~43,500 pools from the day-1 window
+
+22
+00:01:38,126 --> 00:01:43,293
+are still indexed, versus ~5,140 at day 7 and ~280 at day 30.
+
+23
+00:01:43,293 --> 00:01:48,629
+The percentages only look stable because almost everything else
+
+24
+00:01:48,629 --> 00:01:51,000
+has vanished from the index.
+
+25
+00:01:51,000 --> 00:01:56,505
+So every number is auditable: CoinGecko source, alive definition,
+
+26
+00:01:56,505 --> 00:02:02,434
+sample size and survivorship-bias upper bound are printed on the page,
+
+27
+00:02:02,434 --> 00:02:06,245
+and one fetch script reproduces the snapshot.
+
+28
+00:02:06,245 --> 00:02:10,480
 Long Tail — see the rotation, count the survivors.
